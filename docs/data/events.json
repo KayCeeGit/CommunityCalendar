@@ -635,5 +635,44 @@
     ],
     "organiser": "ready-to-fence",
     "url": "https://www.instagram.com/ready_to_fence/"
+  },
+  {
+    "id": "evt-0032",
+    "name": "Summer Beginner Fencing Camp (27–29 Jan 2027)",
+    "type": "other",
+    "start_date": "2027-01-27",
+    "end_date": "2027-01-29",
+    "gender": [
+      "mens",
+      "womens"
+    ],
+    "level": [
+      "u12",
+      "u11"
+    ],
+    "venue": "Sydney Beyond Fencing Club, Artarmon",
+    "organiser": "sydney-beyond",
+    "url": "https://nswfencing.org.au/public/schedule/events/91859-summer-beginner-fencing-camp-27-29-jan-2027"
+  },
+  {
+    "id": "evt-0033",
+    "name": "75th Nils Saksen Mixed Handicap Foil",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "weapons": [
+      "foil"
+    ],
+    "format": [
+      "individual"
+    ],
+    "gender": [
+      "mens",
+      "womens"
+    ],
+    "level": [
+      "open"
+    ],
+    "organiser": "the-swords-club",
+    "url": "https://www.facebook.com/share/p/1JLqWpKZkS/"
   }
 ]

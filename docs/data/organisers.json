@@ -101,5 +101,24 @@
     "name": "Ready To Fence",
     "image": "img/ready-to-fence.webp",
     "aliases": []
+  },
+  {
+    "id": "sydney-beyond",
+    "name": "Sydney Beyond Fencing Club",
+    "image": "img/sydney-beyond.jpg",
+    "aliases": [
+      "SBFC",
+      "Sydney Beyond",
+      "Beyond"
+    ]
+  },
+  {
+    "id": "the-swords-club",
+    "name": "The Swords Club",
+    "image": "img/the-swords-club.jpg",
+    "aliases": [
+      "TSC",
+      "Swords Club"
+    ]
   }
 ]

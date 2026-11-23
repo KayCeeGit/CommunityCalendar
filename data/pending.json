@@ -536,5 +536,79 @@
       "url": "https://www.instagram.com/ready_to_fence/"
     },
     "event_id": "evt-0031"
+  },
+  {
+    "pid": "q-0019",
+    "status": "rejected",
+    "source": "scraper",
+    "source_url": "https://nswfencing.org.au/public/schedule/events/91691-school-championship-ready-to-fence",
+    "source_note": "NSWFA events calendar. AI note: A school championship, so a competition; the U8 bound is not in the allowed level list and was left out.",
+    "added": "2026-11-23",
+    "event": {
+      "name": "School Championship - Ready to Fence",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "level": [
+        "u14"
+      ],
+      "venue": "Ready to Fence Fencing Club, Hornsby",
+      "organiser": "ready-to-fence",
+      "url": "https://nswfencing.org.au/public/schedule/events/91691-school-championship-ready-to-fence"
+    }
+  },
+  {
+    "pid": "q-0020",
+    "status": "approved",
+    "source": "scraper",
+    "source_url": "https://nswfencing.org.au/public/schedule/events/91859-summer-beginner-fencing-camp-27-29-jan-2027",
+    "source_note": "NSWFA events calendar. AI note: A beginner training camp for children, not a competition.",
+    "added": "2026-11-23",
+    "event": {
+      "name": "Summer Beginner Fencing Camp (27–29 Jan 2027)",
+      "type": "other",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-29",
+      "gender": [
+        "mens",
+        "womens"
+      ],
+      "level": [
+        "u12",
+        "u11"
+      ],
+      "venue": "Sydney Beyond Fencing Club, Artarmon",
+      "organiser": "sydney-beyond",
+      "url": "https://nswfencing.org.au/public/schedule/events/91859-summer-beginner-fencing-camp-27-29-jan-2027"
+    },
+    "event_id": "evt-0032"
+  },
+  {
+    "pid": "q-0021",
+    "status": "approved",
+    "source": "post",
+    "source_url": "https://www.facebook.com/share/p/1JLqWpKZkS/",
+    "source_note": "Pasted post. AI note: A handicap foil competition on Saturday 12 December 2026, which I checked falls on a Saturday; the venue is only described as a school.",
+    "added": "2026-11-23",
+    "event": {
+      "name": "75th Nils Saksen Mixed Handicap Foil",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "weapons": [
+        "foil"
+      ],
+      "format": [
+        "individual"
+      ],
+      "gender": [
+        "mens",
+        "womens"
+      ],
+      "level": [
+        "open"
+      ],
+      "organiser": "the-swords-club",
+      "url": "https://www.facebook.com/share/p/1JLqWpKZkS/"
+    },
+    "event_id": "evt-0033"
   }
 ]
