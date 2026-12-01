@@ -35,8 +35,8 @@
 
             <section id="tab-post" hidden>
                 <h2>Add from a post</h2>
-                <p class="note">Crop a screenshot to just the post (Win+Shift+S), click "See more" first so the whole caption shows, then press Ctrl+V on this page.
-                    Paste several for a carousel. Pasted text works too.</p>
+                <p class="note">Crop a screenshot to just the post, include the whole caption, paste on this page.
+                    Can paste several images. Pasted text works too.</p>
                 <ul id="post-errors" class="errors" hidden></ul>
 
                 <form id="post-form" novalidate>
@@ -154,8 +154,8 @@
 
             <section id="tab-scrapers" hidden>
                 <h2>Run the scrapers</h2>
-                <p class="note">Each button runs the same thing as <code>npm run scrape:…</code> in a terminal. New events go to the Queue for your review; nothing is published from here.
-                    The output appears below as it happens. Only one scraper runs at a time.</p>
+                <p class="note">Each button runs the same thing as <code>npm run scrape:…</code> in a terminal. New events go to the Queue for review.
+                    Only one scraper can run at a time, and the NSWFA scraper requires an API key.</p>
                 <div class="buttons" id="scraper-buttons"></div>
 
                 <div class="term" role="region" aria-label="Scraper output">
@@ -166,7 +166,7 @@
                         <button type="button" id="term-stop" class="danger" hidden>Stop</button>
                     </div>
                     <div id="term-out" class="term-out" tabindex="0" aria-live="polite">
-                        <p class="term-empty">Nothing has run yet. Press a button above.</p>
+                        <p class="term-empty">Nothing has run yet.</p>
                     </div>
                 </div>
             </section>
