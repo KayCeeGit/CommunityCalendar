@@ -610,5 +610,127 @@
       "url": "https://www.facebook.com/share/p/1JLqWpKZkS/"
     },
     "event_id": "evt-0033"
+  },
+  {
+    "pid": "q-0022",
+    "status": "approved",
+    "source": "scraper",
+    "source_url": "https://nswfencing.org.au/public/schedule/events/91859-summer-beginner-fencing-camp-4-6-jan-2027",
+    "source_note": "NSWFA events calendar. AI note: A beginner training camp for children aged 6–12, not a competition.",
+    "added": "2026-12-12",
+    "event": {
+      "name": "Summer Beginner Fencing Camp (4–6 Jan 2027)",
+      "type": "other",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-06",
+      "level": [
+        "u12",
+        "u11",
+        "u10"
+      ],
+      "venue": "Sydney Beyond Fencing Club, Artarmon",
+      "organiser": "sydney-beyond",
+      "url": "https://nswfencing.org.au/public/schedule/events/91859-summer-beginner-fencing-camp-4-6-jan-2027"
+    },
+    "event_id": "evt-0034"
+  },
+  {
+    "pid": "q-0023",
+    "status": "approved",
+    "source": "scraper",
+    "source_url": "https://nswfencing.org.au/public/schedule/events/92559-summer-epee-camp-saf",
+    "source_note": "NSWFA events calendar. AI note: A training camp with a coach, not a tournament, so it is not a competition.",
+    "added": "2026-12-12",
+    "event": {
+      "name": "Summer Epee Camp",
+      "type": "other",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-16",
+      "weapons": [
+        "epee"
+      ],
+      "venue": "Sydney Beyond Fencing Club, Artarmon",
+      "organiser": "sydney-beyond",
+      "url": "https://nswfencing.org.au/public/schedule/events/92559-summer-epee-camp-saf"
+    },
+    "event_id": "evt-0035"
+  },
+  {
+    "pid": "q-0024",
+    "status": "approved",
+    "source": "scraper",
+    "source_url": "https://nswfencing.org.au/public/schedule/events/92560-summer-foil-camp-sbf",
+    "source_note": "NSWFA events calendar. AI note: A foil training camp over three days, not a competition.",
+    "added": "2026-12-12",
+    "event": {
+      "name": "Summer Foil Camp @ SBF",
+      "type": "other",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-09",
+      "weapons": [
+        "foil"
+      ],
+      "venue": "Sydney Beyond Fencing Club, Artarmon",
+      "organiser": "sydney-beyond",
+      "url": "https://nswfencing.org.au/public/schedule/events/92560-summer-foil-camp-sbf"
+    },
+    "event_id": "evt-0036"
+  },
+  {
+    "pid": "q-0025",
+    "status": "approved",
+    "source": "scraper",
+    "source_url": "https://nswfencing.org.au/public/schedule/events/92562-summer-fencing-camps-at-ready-to-fence-with-coach-taras",
+    "source_note": "NSWFA events calendar. AI note: A summer fencing camp for children aged 6-12, which is a training camp rather than a competition.",
+    "added": "2026-12-12",
+    "event": {
+      "name": "Summer Fencing Camps at Ready to Fence with Coach Taras",
+      "type": "other",
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-29",
+      "level": [
+        "u12",
+        "u10"
+      ],
+      "venue": "Ready to Fence Fencing Club, Hornsby",
+      "organiser": "ready-to-fence",
+      "url": "https://nswfencing.org.au/public/schedule/events/92562-summer-fencing-camps-at-ready-to-fence-with-coach-taras"
+    },
+    "event_id": "evt-0037"
+  },
+  {
+    "pid": "q-0026",
+    "status": "rejected",
+    "source": "scraper",
+    "source_url": "https://nswfencing.org.au/public/schedule/events/92563-summer-ready-to-fence-fencing-camps-hornsby",
+    "source_note": "NSWFA events calendar. AI note: This is a holiday fencing camp for children aged 6-12, which is a training camp rather than a competition.",
+    "added": "2026-12-12",
+    "event": {
+      "name": "Summer Ready to Fence Fencing Camps, Hornsby",
+      "type": "other",
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-29",
+      "venue": "Ready to Fence Fencing Club, Hornsby",
+      "organiser": "ready-to-fence",
+      "url": "https://nswfencing.org.au/public/schedule/events/92563-summer-ready-to-fence-fencing-camps-hornsby"
+    }
+  },
+  {
+    "pid": "q-0027",
+    "status": "approved",
+    "source": "scraper",
+    "source_url": "https://nswfencing.org.au/public/schedule/events/92610-summer-beginner-fencing-camp-21-23-jan-2027",
+    "source_note": "NSWFA events calendar. AI note: A beginner training camp, not a competition.",
+    "added": "2026-12-12",
+    "event": {
+      "name": "Summer Beginner Fencing Camp (21–23 Jan 2027)",
+      "type": "other",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-23",
+      "venue": "Sydney Beyond Fencing Club, Artarmon",
+      "organiser": "sydney-beyond",
+      "url": "https://nswfencing.org.au/public/schedule/events/92610-summer-beginner-fencing-camp-21-23-jan-2027"
+    },
+    "event_id": "evt-0038"
   }
 ]
